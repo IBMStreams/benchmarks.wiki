@@ -1,7 +1,7 @@
 # Overview
-This project contains two email processing applications used for doing detailed performance analysis between InfoSphere Streams and Apache Storm.  The applications process emails from the Enron dataset and calculate metrics on the emails.
+This project contains two email processing applications used for doing detailed performance analysis between IBM InfoSphere Streams and Apache Storm. The applications process emails from the Enron dataset and calculate metrics on the emails.
 
-For details descriptions of the applications, please refer to the report here:
+For a detailed description of the applications, please refer to the report here:
 https://developer.ibm.com/streamsdev/wp-content/uploads/sites/15/2014/04/Streams-and-Storm-April-2014-Final.pdf
 
 In each of the applications, there are three distinct tasks that need to be performed:
