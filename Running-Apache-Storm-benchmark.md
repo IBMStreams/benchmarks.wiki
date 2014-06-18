@@ -34,7 +34,6 @@ Final number of characters, words, and paragraphs, throughput, elapsed time, and
 See Configuration section above for details of "logspath"
 
 1. Interval metrics can be obtained from `<logspath>/<job_id>/GlobalMetricsBolt` and `<logspath>/<job_id>/GlobalMetricsBolt_Throughput`
-
 1. To collect CPU Time after the job has completed:
 ..1. `jps`
 Note down the PIDs of all Worker processes
