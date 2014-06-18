@@ -1,18 +1,18 @@
 # Overview
 
-**Before you begin,** make sure you compiled the application and created dataset:
+**Before you begin,** make sure you compiled the application and created the required dataset:
 [Create dataset for Apache Storm benchmark](Create dataset for Apache Storm benchmark)
 
 The Apache Storm benchmark contains the following topologies:
 
-1. EnronTopology: Complete application benchmark
-1. TrivialTopology1: Same as EnronTopology but filter, modify, and metrics are unity bolts
-1. TrivialTopology2: Same as TrivialTopology1 but filter and modify bolts are removed
-1. TrivialTopology3: Same as TrivialTopology2 but serialization and deserialization bolts are removed
-This topology requires an unserialized but compressed dataset (create using com.ibm.storm.email.benchmark.testing.CreateCompressedDatasetSequential)
-1. TrivialTopology4: Same as TrivialTopology3 but without compression and decompression
+1. `EnronTopology`: Complete application benchmark
+1. `BareboneTopology`: Same as `EnronTopology` but filter, modify, and metrics are unity bolts
+1. `TrivialTopology1`: Same as `BareboneTopology` but filter and modify bolts are removed
+1. `TrivialTopology2`: Same as `TrivialTopology1` but serialization and deserialization bolts are removed
+This topology requires an unserialized but compressed dataset (create using `com.ibm.storm.email.benchmark.testing.CreateCompressedDatasetSequential`)
+1. `RestrictedTopology`: Same as `TrivialTopology2` but without compression and decompression
 This topology requires an uncompressed dataset (create
-using com.ibm.storm.email.benchmark.testing.CreateSerializedDatasetSequential)
+using `com.ibm.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
 
 # To Run the application benchmark
 `storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
