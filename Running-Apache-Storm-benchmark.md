@@ -17,10 +17,10 @@ using `com.ibm.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
 # To Run the application benchmark
 `storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
 
-These topologies make use of vanilla shuffle grouping. If you want to use localOrShuffle group instead, use com.ibm.storm.email.benchmark.local.<topology_name>.
+These topologies make use of vanilla shuffle grouping. If you want to use _localOrShuffle_ group instead, use `com.ibm.storm.email.benchmark.local.<topology_name>`.
 
 For some setups, especially single process ones, shuffle seems to perform
-better than localOrShuffle.
+better than _localOrShuffle_.
 
 # Final Metrics Configuration
 1. The final metrics are emitted by the Global Metrics Bolt
@@ -36,7 +36,7 @@ See Configuration section above for details of "logspath"
 1. Interval metrics can be obtained from `<logspath>/<job_id>/GlobalMetricsBolt` and `<logspath>/<job_id>/GlobalMetricsBolt_Throughput`
 
 1. To collect CPU Time after the job has completed:
-   a. `jps `
+   a. `jps`
       Note down the PIDs of all Worker processes
    a. For each Worker PID
       `ps -e -o pid,cputime | grep <pid>`
