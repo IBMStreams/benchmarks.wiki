@@ -24,8 +24,8 @@ better than _localOrShuffle_.
 
 # Final Metrics Configuration
 1. The final metrics are emitted by the Global Metrics Bolt
-1. To this end, it needs to know the total number of emails. It gets this number from the configuration file (totalemails)
-1. This number needs to be updated each time the dataset changes. Just uncomment the totalemails for the corresponding dataset in the configuration file
+1. To this end, it needs to know the total number of emails. It gets this number from the configuration file (`totalemails`)
+1. This number needs to be updated each time the dataset changes. Just uncomment the `totalemails` for the corresponding dataset in the configuration file
 
 # Results Collection
 
@@ -36,6 +36,7 @@ See Configuration section above for details of "logspath"
 1. Interval metrics can be obtained from `<logspath>/<job_id>/GlobalMetricsBolt` and `<logspath>/<job_id>/GlobalMetricsBolt_Throughput`
 
 1. To collect CPU Time after the job has completed:
+
    a. `jps`
       Note down the PIDs of all Worker processes
    a. For each Worker PID
