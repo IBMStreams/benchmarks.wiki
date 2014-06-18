@@ -11,7 +11,7 @@ project to the root of StreamsEmailBenchmark:
 
 1.  Copy your serialized/compressed dataset (obtained using StreamsPrepareDataset) to `StreamsEmailBenchmark/data`
 
-Note: Naming convention should be filename0.av to `filename<parallelism>.av`
+Note: Naming convention should be `filename0.av` to `filename<parallelism>.av`
 
 # Compile
 To build the application, go to the root directory of StreamsEmailBenchmark, and type `make all PARALLELISM=<parallelism>` at the command line.
@@ -22,3 +22,6 @@ To run the application:
 1.  Make sure a streams instance is created and started
 1.  To submit the job to the streams instance:
   ` streamtool submitjob output/Main/Distributed/Main.adl filename=<input_file_name> windowTime=<flush_interval_for_metrics> printWindowMetrics=<yes_or_no>`
+
+# Results Collection
+* Metrics will be dumped to `stdout`
