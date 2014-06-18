@@ -2,7 +2,7 @@ To prepare the data set for the benchmark applications, you need to first compil
 
 ## Compile "StormEmailBenchmark"
 1. Go to the root directory of "StormEmailBenchmark"
-1. type "mvn package" at the command line
+1. Execute `mvn package` at the command line
 
 ## Preprocessing:
 1. Download Enron dataset from: http://www.cs.cmu.edu/~./enron/enron_mail_20110402.tgz
