@@ -30,7 +30,7 @@ Note:  Make sure the include files are located at /usr/local/include and shared 
 
 [Create dataset for InfoSphere Streams benchmark](Create dataset for InfoSphere Streams benchmark)
 
-Running InfoSphere Streams benchmark
+[Running InfoSphere Streams benchmark](Running InfoSphere Streams benchmark)
 
 [Create dataset for Apache Storm benchmark](Create dataset for Apache Storm benchmark)
 
