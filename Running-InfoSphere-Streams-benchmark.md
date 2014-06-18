@@ -25,3 +25,4 @@ To run the application:
 
 # Results Collection
 * Metrics will be dumped to `stdout`
+* CPU Time can be obtained by visually inspecting the SPL graph in Streams Studio
