@@ -16,7 +16,7 @@ three is present within the package `com.ibm.storm.email.benchmark.testing`.
       * For use with topologies: `EnronTopology`, `BareboneTopology`, and `TrivialTopology1`
    1. Compressed and Unserialized
       * Generated using `CreateCompressedDatasetSequential`
-      * For use with topology TrivialTopology2
+      * For use with topology `TrivialTopology2`
    1. Uncompressed and Serialized
       * Generated using `CreateSerializedDatasetSequential`
       * For use with topology `RestrictedTopology`
