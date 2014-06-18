@@ -36,7 +36,7 @@ See Configuration section above for details of "logspath"
 1. Interval metrics can be obtained from `<logspath>/<job_id>/GlobalMetricsBolt` and `<logspath>/<job_id>/GlobalMetricsBolt_Throughput`
 
 1. To collect CPU Time after the job has completed:
-..a. `jps`
+..1. `jps`
 Note down the PIDs of all Worker processes
-..a. For each Worker PID
+..1. For each Worker PID
 `ps -e -o pid,cputime | grep <pid>`
