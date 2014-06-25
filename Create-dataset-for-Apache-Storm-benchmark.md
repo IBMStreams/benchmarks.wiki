@@ -9,7 +9,7 @@ To create dataset for Apache Storm benchmark:
 and goes up till _m-1_ where, _m_ is the parallelism of the spout
 * The dataset should be present on NFS
 * Three different datasets can be generated. The generation code for all 
-three is present within the package `com.ibm.storm.email.benchmark.testing`.
+three is present within the package `com.ibm.streamsx.storm.email.benchmark.testing`.
 
    1. Compressed and Serialized: for the main application benchmark 
       * Generated using `CreateDatasetSequential`
@@ -25,9 +25,9 @@ The input to these is the output of the preprocessing stage and their arguments 
 
 For instance, to generate the serialized/compressed data:
 
-`java -cp target/storm-email-benchmark-1.0-jar-with-dependencies.jar \`
-`com.ibm.storm.email.benchmark.testing.CreateDatasetSequential \`
-`<input_path: the output of CoalesceEnronDataset> \`
+`java -cp target/storm-email-benchmark-1.0-jar-with-dependencies.jar `
+`com.ibm.streamsx.storm.email.benchmark.testing.CreateDatasetSequential `
+`<input_path: the output of CoalesceEnronDataset> `
 `<output_file_path>`
 
 # Next steps:
