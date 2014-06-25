@@ -6,12 +6,17 @@ The **StreamsPrepareDataset** project can be used to create the data set for the
 # Prerequisites:
 
 1. Avro C++: 1.7.4
+
    Installation Guide: http://avro.apache.org/docs/1.7.4/api/cpp/html/index.html
+
    Make sure the include files are located at `/usr/local/include` and shared libraries at `/usr/local/lib`
 2. Boost 1.54.0 (required by Avro)
+
    Installation Guide: http://www.boost.org/doc/libs/1_54_0/doc/html/bbv2/installation.html
+
    Make sure the include files are located at `/usr/local/include` and shared libraries at `/usr/local/lib`
 3. Avro Email Schema File
+
    Copy the directory emailavro from this directory to `/usr/local/include`
 
    You can also alternatively regenerate email.hh by using the Avro C++ compiler:
