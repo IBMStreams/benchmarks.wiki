@@ -21,6 +21,7 @@ The **StreamsPrepareDataset** project can be used to create the data set for the
 
    You can also alternatively regenerate email.hh by using the Avro C++ compiler:
    `avrogencpp email.avsc`
+   
    `email.avsc` is present in the Storm project under `src/avro`
 
 # Compilation
