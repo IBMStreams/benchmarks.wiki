@@ -17,14 +17,14 @@ The **StreamsPrepareDataset** project can be used to create the data set for the
    Make sure the include files are located at `/usr/local/include` and shared libraries at `/usr/local/lib`
 3. Avro Email Schema File
 
-   Copy the directory emailavro from StreamsPrepareDataset to `/usr/local/include`
+   Create a folder `emailavro` under `/usr/local/include`
+
+   Copy `email.hh` from StreamsPrepareDataset to `/usr/local/include/emailavro`
 
    You can also alternatively regenerate email.hh by using the Avro C++ compiler:
    `avrogencpp -i email.avsc -o email.hh`
    
    `email.avsc` is present in StreamsPrepareDataset
-
-   Copy the generated email.hh to the emailavro folder
 
 # Compilation
 To build the application:
