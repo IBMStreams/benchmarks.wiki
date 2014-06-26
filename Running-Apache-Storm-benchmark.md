@@ -9,15 +9,15 @@ The Apache Storm benchmark contains the following topologies:
 1. `BareboneTopology`: Same as `EnronTopology` but filter, modify, and metrics are unity bolts
 1. `TrivialTopology1`: Same as `BareboneTopology` but filter and modify bolts are removed
 1. `TrivialTopology2`: Same as `TrivialTopology1` but serialization and deserialization bolts are removed
-This topology requires an unserialized but compressed dataset (create using `com.ibm.storm.email.benchmark.testing.CreateCompressedDatasetSequential`)
+This topology requires an unserialized but compressed dataset (create using `com.ibm.streamsx.storm.email.benchmark.testing.CreateCompressedDatasetSequential`)
 1. `RestrictedTopology`: Same as `TrivialTopology2` but without compression and decompression
 This topology requires an uncompressed dataset (create
-using `com.ibm.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
+using `com.ibm.streamsx.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
 
 # To Run the application benchmark
-`storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
+`storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.streamsx.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
 
-These topologies make use of vanilla shuffle grouping. If you want to use _localOrShuffle_ group instead, use `com.ibm.storm.email.benchmark.local.<topology_name>`.
+These topologies make use of vanilla shuffle grouping. If you want to use _localOrShuffle_ group instead, use `com.ibm.streamsx.storm.email.benchmark.local.<topology_name>`.
 
 For some setups, especially single process ones, shuffle seems to perform
 better than _localOrShuffle_.
