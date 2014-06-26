@@ -12,6 +12,7 @@ project to the root of StreamsEmailBenchmark:
 1.  Copy your serialized/compressed dataset (obtained using StreamsPrepareDataset) to `StreamsEmailBenchmark/data`
 
 Note: Naming convention should be `filename0.av` to `filename<parallelism>.av`
+<Samantha:  Where is this naming convenstion mean?  do I have to name the file this way?>
 
 # Compile
 To build the application, go to the root directory of StreamsEmailBenchmark, and type `make all PARALLELISM=<parallelism>` at the command line.
