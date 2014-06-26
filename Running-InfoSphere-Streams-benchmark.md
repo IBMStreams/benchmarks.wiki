@@ -18,12 +18,23 @@ Note: Naming convention should be `filename0.av` to `filename<parallelism>.av`
 # Compile
 To build the application, go to the root directory of StreamsEmailBenchmark, and type `make all PARALLELISM=<parallelism>` at the command line.
 
+
+
 # Execution
 To run the application:
 
 1.  Make sure a streams instance is created and started
 1.  To submit the job to the streams instance:
   ` streamtool submitjob output/Main/Distributed/Main.adl filename=<input_file_name> windowTime=<flush_interval_for_metrics> printWindowMetrics=<yes_or_no>`
+
+**Samantha:  This step does not work:**
+ **streamtool submitjob -i storm@chanskw output/Main/Distributed/Main.adl -P filename=25percentEnronDataSet -P windowTime=5 -P printWindowMetrics=yes**
+
+**CDISC5093E The output/Main/Distributed/Main.adl compiled application file could not be accessed. Check that the permissions of the application file are set to allow access. The error is: No such file or directory**
+
+**You sure make all builds the right thing?**
+
+**Also, what are we supposed to put down for windowTime ?  what's the unit for window time, seconds or ms?**
 
 # Results Collection
 * Metrics will be dumped to `stdout`
