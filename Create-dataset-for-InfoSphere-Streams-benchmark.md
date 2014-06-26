@@ -23,11 +23,11 @@ The **StreamsPrepareDataset** project can be used to create the data set for the
 
    You can also alternatively regenerate email.hh by using the Avro C++ compiler:
 
-   1.  go to folder StreamsPrepareDataset/
+   1.  Go to folder StreamsPrepareDataset/
    2.  Run the following command:
    `avrogencpp -i email.avsc -o email.hh`   
 
-   A email.hh file will be generated and you can copy it to the /usr/local/include/emailavro directory.
+   `A email.hh file will be generated and you can copy it to the /usr/local/include/emailavro` directory.
 
 # Compilation
 To build the application:
