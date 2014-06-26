@@ -41,7 +41,7 @@ Before you can run the application, copy the dataset generated from the previous
 # Execution
 1.  Make sure a Streams instance is created and running.
 1.  To submit the job to the Streams instance:
-`streamtool submitjob output/Main/Distributed/Main.adl filename=<input_file_name>`
+` streamtool submitjob -i <instanceName> output/Main/Distributed/Main.adl -P filename=<input filename in data dir>`
 
 # Next Step:
 [Running InfoSphere Streams benchmark ](Running InfoSphere Streams benchmark )
