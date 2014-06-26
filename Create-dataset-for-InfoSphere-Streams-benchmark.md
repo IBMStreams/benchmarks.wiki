@@ -28,6 +28,7 @@ The **StreamsPrepareDataset** project can be used to create the data set for the
    `avrogencpp -i email.avsc -o email.hh`   
 
    `A email.hh` file will be generated which you need to copy to the `/usr/local/include/emailavro` directory.
+**Samantha:  Figure out what to do here... the step here does not work**
 
 # Compilation
 To build the application:
