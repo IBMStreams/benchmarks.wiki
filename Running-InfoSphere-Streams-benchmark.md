@@ -13,6 +13,8 @@ project to the root of StreamsEmailBenchmark:
 
 Note: Naming convention should be `filename0.av` to `filename<parallelism>.av`
 
+For instance, if you want to process two files in parallel, they should be named, `filename0.av` and `filename1.av`
+
 **Samantha:  Where is this naming convenstion mean?  do I have to name the file this way?**
 
 # Compile
@@ -25,7 +27,7 @@ To run the application:
 
 1.  Make sure a streams instance is created and started
 1.  To submit the job to the streams instance:
-  ` streamtool submitjob output/Main/Distributed/Main.adl filename=<input_file_name> windowTime=<flush_interval_for_metrics> printWindowMetrics=<yes_or_no>`
+  ` streamtool submitjob output/Main/Distributed/Main.adl filename=<input_file_name> windowTime=<flush_interval_for_metrics_in_secs> printWindowMetrics=<yes_or_no>`
 
 **Samantha:  This step does not work:**
  **streamtool submitjob -i storm@chanskw output/Main/Distributed/Main.adl -P filename=25percentEnronDataSet -P windowTime=5 -P printWindowMetrics=yes**
