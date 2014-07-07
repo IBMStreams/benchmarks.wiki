@@ -17,6 +17,9 @@ using `com.ibm.streamsx.storm.email.benchmark.testing.CreateSerializedDatasetSeq
 # To Run the application benchmark
 `storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.streamsx.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
 
+In local mode, Storm will be executed as a standalone local application
+In remote mode, an existing Storm deployment will be used
+
 These topologies make use of vanilla shuffle grouping. If you want to use _localOrShuffle_ group instead, use `com.ibm.streamsx.storm.email.benchmark.local.<topology_name>`.
 
 For some setups, especially single process ones, shuffle seems to perform
