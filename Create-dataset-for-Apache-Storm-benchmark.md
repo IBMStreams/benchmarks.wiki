@@ -5,9 +5,6 @@ Make sure you have performed this step:  [Preprocess Enron Email Dataset](Prepro
 
 To create dataset for Apache Storm benchmark:
 
-* The dataset naming convention is `name<n>.ext`, where _n_ starts from 0
-and goes up till _m-1_ where, _m_ is the parallelism of the spout
-* The dataset should be present on NFS
 * Three different datasets can be generated. The generation code for all 
 three is present within the package `com.ibm.streamsx.storm.email.benchmark.testing`.
 
