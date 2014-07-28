@@ -14,6 +14,15 @@ This topology requires an unserialized but compressed dataset (create using `com
 This topology requires an uncompressed dataset (create
 using `com.ibm.streamsx.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
 
+# Configuration
+- Copy `conf/storm.email.properties` to your home folder (~/) and fill out the missing values
+At a minimum, these values will need to be filled in:
+1. `logspath`: path to custom logs folder
+1. `filepath`: path to input file
+1. `filename`: name of the input file
+1. `fileext`: extension of the input file
+- The parallelism of the pipeline can be varied by changing the values of the *spout and *bolt keys in the configuration file
+
 # To Run the application benchmark
 `storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.streamsx.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
 
