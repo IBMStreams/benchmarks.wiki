@@ -36,7 +36,7 @@ To build the application:
 1.  type `make all` at the command line
 
 # Set up
-Before you can run the application, copy the dataset generated from the previous preprocessing step to `StreamsPrepareDataset/data` directory.
+Before you can run the application, copy the dataset generated from the previous preprocessing step ([Preprocess Enron Email Dataset](Preprocess Enron Email Dataset)) to `StreamsPrepareDataset/data` directory.
 
 # Execution
 1.  Make sure a Streams instance is created and running.
