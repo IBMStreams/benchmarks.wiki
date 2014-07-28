@@ -3,9 +3,7 @@ In this step, you will create the dataset file necessary for the StormEmailBench
 **Before you begin:**
 Make sure you have performed this step:  [Preprocess Enron Email Dataset](Preprocess Enron Email Dataset  )
 
-To create dataset for Apache Storm benchmark:
-
-* Three different datasets can be generated. The generation code for all 
+Three different datasets can be generated. The generation code for all 
 three is present within the package `com.ibm.streamsx.storm.email.benchmark.testing`.
 
    1. Compressed and Serialized: for the main application benchmark 
