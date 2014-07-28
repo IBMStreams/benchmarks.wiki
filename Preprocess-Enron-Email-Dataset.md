@@ -1,6 +1,6 @@
 To prepare the data set for the benchmark applications, you need to first compile the StormEmailBenchmark and then use the `CoalesceEnronDataset `class to combine all emails into a single file.
 
-## Compile "StormEmailBenchmark"
+## Build "StormEmailBenchmark"
 1. Go to the root directory of "StormEmailBenchmark"
 1. Execute `mvn package` at the command line
 
