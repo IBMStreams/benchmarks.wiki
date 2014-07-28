@@ -27,7 +27,7 @@ The parallelism of the pipeline can be varied by changing the values of the *spo
 
 # Version
 The code works with Storm 0.8.2 and 0.9.0.1
-The version is selected by setting a) storm.version in pom.xml and b) stormversion in storm.email.properties
+The version is selected by setting a) `storm.version` in `pom.xml` and b) `stormversion` in `storm.email.properties`
 
 # To Run the application benchmark
 `storm jar target/storm-email-benchmark-1.0-jar-with-dependencies.jar com.ibm.streamsx.storm.email.benchmark.<topology_name> <local_or_remote> <job_id>`
