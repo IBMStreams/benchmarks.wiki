@@ -17,6 +17,7 @@ using `com.ibm.streamsx.storm.email.benchmark.testing.CreateSerializedDatasetSeq
 # Configuration
 Copy `conf/storm.email.properties` to your home folder (~/) and fill out the missing values
 At a minimum, these values will need to be filled in:
+
 1. `logspath`: path to custom logs folder
 1. `filepath`: path to input file
 1. `filename`: name of the input file
