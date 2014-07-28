@@ -29,6 +29,8 @@ At a minimum, these values will need to be filled in:
 1. `filename`: name of the input file
 1. `fileext`: extension of the input file
 
+For instance, if you have four spouts, then you should have `name0.ext`, `name1.ext`, `name2.ext`, and `name3.ext` on your NFS. `filepath` would point to the folder where these 4 files are located, `filename` would be `name`, and `fileext` would be `.ext`
+
 The parallelism of the pipeline can be varied by changing the values of the *spout and *bolt keys in the configuration file
 
 # Version
