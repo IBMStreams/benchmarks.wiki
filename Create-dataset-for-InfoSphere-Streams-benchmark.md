@@ -36,14 +36,14 @@ To build the application:
 1.  type `make all` at the command line
 
 # Set up
-Before you can run the application, copy the dataset generated from the previous preprocessing step ([Preprocess Enron Email Dataset](Preprocess Enron Email Dataset)) to `StreamsPrepareDataset/data` directory.
+Before you can run the application, copy the dataset generated from the previous preprocessing step ([Preprocess Enron Email Dataset](Preprocess Enron Email Dataset)) to `StreamsPrepareDataset/data` directory with extension `.txt`.
 
 # Execution
 1.  Make sure a Streams instance is created and running.
 1.  To submit the job to the Streams instance:
 ` streamtool submitjob -i <instanceName> output/Main/Distributed/Main.adl -P filename=<input filename in data dir>`
 
-**Samantha:  Fix the instructon about input filename here... we cannot put in the extension of the filename.. can only put down filename without file extension.**
+Note that `filename` should not contain the extension, i.e. if the file in the `data` folder is `foobar.txt` then `filename` should be `foobar`.
 
 # Next Step:
 [Running InfoSphere Streams benchmark ](Running InfoSphere Streams benchmark )
