@@ -14,6 +14,12 @@ This topology requires an unserialized but compressed dataset (create using `com
 This topology requires an uncompressed dataset (create
 using `com.ibm.streamsx.storm.email.benchmark.testing.CreateSerializedDatasetSequential`)
 
+# Dataset Naming Convention
+* Each spout requires its own dedicated input file
+* The first spout would get `name0.ext`, the second `name1.ext`, and so on. Therefore, the dataset naming convention is `name<n>.ext`, where _n_ starts from 0
+and goes up till _m-1_ where, _m_ is the parallelism of the spout
+* The dataset should be present on NFS
+
 # Configuration
 Copy `conf/storm.email.properties` to your home folder (~/) and fill out the missing values
 At a minimum, these values will need to be filled in:
