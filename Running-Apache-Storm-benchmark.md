@@ -33,6 +33,11 @@ For instance, if you have four spouts, then you should have `name0.ext`, `name1.
 
 The parallelism of the pipeline can be varied by changing the values of the *spout and *bolt keys in the configuration file
 
+# Final Metrics Configuration
+1. The final metrics are emitted by the Global Metrics Bolt
+1. To this end, it needs to know the total number of emails. It gets this number from the configuration file (`totalemails`)
+1. This number needs to be updated each time the dataset changes. Just uncomment the `totalemails` for the corresponding dataset in the configuration file
+
 # Version
 The code works with Storm 0.8.2 and 0.9.0.1. The version is selected by setting a) `storm.version` in `pom.xml` and b) `stormversion` in `storm.email.properties`
 
@@ -47,11 +52,6 @@ These topologies make use of vanilla shuffle grouping. If you want to use _local
 
 For some setups, especially single process ones, shuffle seems to perform
 better than _localOrShuffle_.
-
-# Final Metrics Configuration
-1. The final metrics are emitted by the Global Metrics Bolt
-1. To this end, it needs to know the total number of emails. It gets this number from the configuration file (`totalemails`)
-1. This number needs to be updated each time the dataset changes. Just uncomment the `totalemails` for the corresponding dataset in the configuration file
 
 # Results Collection
 
