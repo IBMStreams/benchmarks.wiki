@@ -22,6 +22,7 @@ At a minimum, these values will need to be filled in:
 1. `filepath`: path to input file
 1. `filename`: name of the input file
 1. `fileext`: extension of the input file
+
 The parallelism of the pipeline can be varied by changing the values of the *spout and *bolt keys in the configuration file
 
 # To Run the application benchmark
