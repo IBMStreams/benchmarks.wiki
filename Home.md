@@ -15,7 +15,7 @@ Before you get started, make sure that the following software requirements are i
 # Software Requirements:
 
 For Apache Storm Benchmark:
-* Apache Storm 0.8.2 or 9.0.1  (http://storm.incubator.apache.org/)
+* Apache Storm 0.8.2 or 0.9.0.1  (http://storm.incubator.apache.org/)
 * Apache Maven >= 3.0  (http://maven.apache.org/index.html)
 
 For InfoSphere Streams Benchmark:
