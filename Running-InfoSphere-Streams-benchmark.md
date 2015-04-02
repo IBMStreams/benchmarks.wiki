@@ -23,5 +23,5 @@ To run the application:
   ` streamtool submitjob output/Main/Distributed/Main.adl -P filename=<input_file_name> -P windowTime=<flush_interval_for_metrics_in_secs> -P printWindowMetrics=<yes_or_no>`
 
 # Results Collection
-* Metrics will be dumped to `stdout`
+* Metrics will be dumped to `stdout` in case of standalone execution and to the logs in case of distributed execution
 * CPU Time can be obtained by visually inspecting the SPL graph in Streams Studio
