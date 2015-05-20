@@ -23,7 +23,7 @@ For instance, to generate the serialized/compressed data:
 `java -cp target/storm-email-benchmark-1.0-jar-with-dependencies.jar `
 `com.ibm.streamsx.storm.email.benchmark.testing.CreateDatasetSequential `
 `<input_path: the output of CoalesceEnronDataset> `
-`<output_file_path>`
+`<output_file_path_and_filename_with_ext>`
 
 # Next steps:
 [Running Apache Storm benchmark](Running Apache Storm benchmark)
