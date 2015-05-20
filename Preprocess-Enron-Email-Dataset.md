@@ -10,13 +10,13 @@ To prepare the data set for the benchmark applications, you need to first compil
    `java -cp target/storm-email-benchmark-1.0-jar-with-dependencies.jar`
    `com.ibm.streamsx.storm.email.benchmark.testing.CoalesceEnronDataset`
    `<path_to_downloaded_data>/enron_mail_20110402/maildir`
-   `<output_file_path>`
+   `<output_file_path_and_name_with_ext>`
    `no`
 1. To generate the 25% dataset: 
    `java -cp target/storm-email-benchmark-1.0-jar-with-dependencies.jar `
    `com.ibm.streamsx.storm.email.benchmark.testing.CoalesceEnronDataset `
    `<path_to_downloaded_data>/enron_mail_20110402/maildir `
-   `<output_file_path> `
+   `<output_file_path_and_name_with_ext> `
    `yes`
 
 # Next Steps:
